@@ -1,0 +1,125 @@
+.testimonial-section {
+  position: relative;
+  width: min(1120px, calc(100% - 42px));
+  min-height: 96px;
+  margin: 0 auto 16px;
+  padding: 8px 9% 0 6.2%;
+  display: flex;
+  align-items: flex-end;
+  gap: 32px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: #efe7ff;
+}
+
+.testimonial-child {
+  width: 122px;
+  height: 86px;
+  flex: 0 0 122px;
+  object-fit: cover;
+  object-position: center 27%;
+}
+
+.testimonial-content {
+  min-width: 0;
+  flex: 1;
+  align-self: flex-end;
+  padding: 0 0 10px;
+}
+
+.testimonial-content h2 {
+  position: absolute;
+  top: 8px;
+  right: 0;
+  left: 0;
+  margin: 0;
+  color: #1e2b4d;
+  font-size: 18px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.testimonial-quote {
+  position: relative;
+  min-height: 48px;
+  margin: 0;
+  padding: 5px 120px 5px 22px;
+  border-radius: 15px;
+  background: #fff;
+  color: #1e2b4d;
+}
+
+.testimonial-quote::before {
+  position: absolute;
+  top: 15px;
+  left: -9px;
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-right: 11px solid #fff;
+  border-bottom: 8px solid transparent;
+  content: "";
+}
+
+.testimonial-quote blockquote {
+  margin: 0 0 1px;
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.testimonial-quote figcaption {
+  font-size: 11px;
+}
+
+.testimonial-stars {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  color: #f6b916;
+  font-size: 23px;
+  letter-spacing: 1px;
+  transform: translateY(-50%);
+}
+
+@media (max-width: 620px) {
+  .testimonial-section {
+    min-height: 114px;
+    padding: 10px 12px 0;
+    gap: 6px;
+  }
+
+  .testimonial-child {
+    width: 74px;
+    height: 88px;
+    flex-basis: 74px;
+  }
+
+  .testimonial-content {
+    align-self: center;
+    padding-bottom: 10px;
+  }
+
+  .testimonial-content h2 {
+    position: static;
+    margin-bottom: 6px;
+    font-size: 14px;
+  }
+
+  .testimonial-quote {
+    padding: 7px 8px;
+  }
+
+  .testimonial-quote blockquote {
+    font-size: 12px;
+  }
+
+  .testimonial-stars {
+    position: static;
+    display: block;
+    margin-top: 2px;
+    font-size: 15px;
+    line-height: 1;
+    transform: none;
+  }
+}
